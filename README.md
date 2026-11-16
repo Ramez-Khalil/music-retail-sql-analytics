@@ -42,6 +42,18 @@ Executed on SQL Server 2025, version **17.0.1000.7**, on November 16, 2026.
 
 The text logs record execution against the synthetic demonstration dataset.
 
+## SQL Server screenshots
+
+### Relational tables
+Six tables organize customers, artists, catalog items, employees, orders and order details.
+
+![Six music-retail database tables in SQL Server Management Studio](evidence/ssms-tables.png)
+
+### Catalog query
+An inner join combines each music title with its artist and current price.
+
+![SQL Server catalog join and representative query results](evidence/ssms-catalog.png)
+
 ## Implementation highlights
 
 - Foreign keys preserve relationships; positive quantities, nonnegative prices and shipment dates are checked.
