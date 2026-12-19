@@ -66,6 +66,6 @@ An inner join combines each music title with its artist and current price.
 
 ## Background
 
-Developed from Ramez Khalil's CIS 3050 SQL coursework and rebuilt as a standalone portfolio demonstration. Course instructions and the original submitted report are not redistributed here.
+I adapted my CIS 3050 SQL exercises to run against a synthetic dataset. Course instructions and the original submitted report are not redistributed here.
 
 [Project notes](docs/project-notes.md) explain the public fixture, query assumptions and validation scope.
